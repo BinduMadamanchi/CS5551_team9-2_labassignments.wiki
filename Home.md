@@ -16,15 +16,16 @@ We created a web application where user can Login/Register into the application 
 
 
 
-4) Contribution chart for lab assignment 1
+
+**Contribution chart for lab assignment 1 :**
 
 contribution by
 
-Bindu : Web application enhancements in increment 1, over all source code
+Bindu : Web application enhancements in increment 1, over all source code in increment 3
 
-Bhargavi : initial web application design, UI in increment 2
+Bhargavi : initial web application design, UI enhancements using html,CSS in increment 2
 
-
+(Bhargavi : place increments and milestone charts here)
 
 
 **References:**
