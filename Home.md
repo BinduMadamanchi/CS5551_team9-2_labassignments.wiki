@@ -54,6 +54,10 @@ LOGIN/REGISTER Page:
 
 ![](https://github.com/BinduMadamanchi/CS5551_team9-2_labassignments/blob/master/Documentation/Output2.PNG?raw=true)
 
+![](https://github.com/BinduMadamanchi/CS5551_team9-2_labassignments/blob/master/Documentation/About.PNG?raw=true)
+
+![](https://github.com/BinduMadamanchi/CS5551_team9-2_labassignments/blob/master/Documentation/Contact%20Output.PNG?raw=true)
+
 **Also created source and destination folders under "CS5551_team_19-2_labassignments" repository :**
 
 Added ICP partner as collaborator and made this as a shared repository. Contribution and commits by each person are shown in the contribution chart :
