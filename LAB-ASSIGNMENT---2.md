@@ -3,6 +3,9 @@
 
 Class id : 32
 
-### Member 1 :Bhargavi Saipoojitha Chennupati
+### Member 2 :Bhargavi Saipoojitha Chennupati
 
 Class id : 6
+
+### Assignment Description :
+### PART 1 : ANDROID APPLICATION
