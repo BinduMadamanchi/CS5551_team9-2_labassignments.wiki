@@ -27,3 +27,15 @@ Create an Android app that has
 1. FIRST WE CREATE AN ANDROID APPLICATION
 
 ### PART II:
+
+TASK:
+
+Create an ionic application having
+
+1.A Main page
+
+2.Testing
+
+3.Plugin 
+
+4.Performance
