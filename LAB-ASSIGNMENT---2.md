@@ -9,4 +9,8 @@ Class id : 6
 
 ### Assignment Description :
 ### PART 1 : 
-ANDROID APPLICATION
+
+TASK:
+
+To create an Android application which consists of Login and Registration Activities,Home activity and features.
+
