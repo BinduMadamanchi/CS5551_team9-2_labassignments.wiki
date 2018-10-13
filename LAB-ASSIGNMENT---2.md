@@ -14,12 +14,10 @@ TASK:
 
 Create an Android app that has
 
-1.login 
+1.Login Page
 
-2.register page 
+2.Register Page 
 
-3.home page 
+3.Home Page that uses an Android feature and a knowledge service. 
 
-4.that uses an Android feature and a knowledge service. 
-
-5. The app also makes use of Firebase for OAuth services for login, and for real-time storage.
+4.The app also makes use of Firebase for OAuth services for login, and for real-time storage.
