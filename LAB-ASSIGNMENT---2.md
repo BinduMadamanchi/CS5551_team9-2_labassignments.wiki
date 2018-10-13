@@ -8,4 +8,5 @@ Class id : 32
 Class id : 6
 
 ### Assignment Description :
-### PART 1 : ANDROID APPLICATION
+### PART 1 : 
+ANDROID APPLICATION
