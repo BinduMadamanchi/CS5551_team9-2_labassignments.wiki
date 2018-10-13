@@ -25,3 +25,5 @@ Create an Android app that has
 ### PROCEDURE:
 
 1. FIRST WE CREATE AN ANDROID APPLICATION
+
+### PART II:
